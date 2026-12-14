@@ -1,0 +1,1 @@
+var e=()=>window.cuLang?.index()??0,t=t=>t[e()];function n(e){window.addEventListener(`cu-lang`,t=>e(t.detail))}function r(e){return JSON.parse(document.getElementById(e)?.textContent??`{}`)}export{r as i,n,t as r,e as t};
